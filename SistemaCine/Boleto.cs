@@ -19,7 +19,7 @@ namespace SistemaCine
             Cantidad = cantidad;
         }
 
-       
+        public Boleto() { }
 
         public double CalcularTotal() 
         {

@@ -15,7 +15,10 @@ namespace SistemaCine
 
             new Pelicula(1, "Matrix", 120, 70),
             new Pelicula(2, "Inception", 140, 80),
-            new Pelicula(3, "Toy Story", 90, 60)
+            new Pelicula(3, "Toy Story", 90, 60),
+            new Pelicula(4, "Injustice", 110, 90),
+            new Pelicula(5, "Your Name", 90, 80),
+            new Pelicula(6, "Dragon Ball Super: Broly", 100, 40)
             };
         
 
@@ -31,6 +34,7 @@ namespace SistemaCine
 
             Boleto boleto = new Boleto { IdBoleto = 1, Pelicula = pelicula, Cantidad = cantidad };
             boleto.MostrarBoleto();
+            Console.ReadKey();
 
         }
     }

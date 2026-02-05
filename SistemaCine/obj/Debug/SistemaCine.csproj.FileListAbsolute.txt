@@ -1,0 +1,8 @@
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\bin\Debug\SistemaCine.exe.config
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\bin\Debug\SistemaCine.exe
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\bin\Debug\SistemaCine.pdb
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\obj\Debug\SistemaCine.csproj.AssemblyReference.cache
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\obj\Debug\SistemaCine.csproj.CoreCompileInputs.cache
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\obj\Debug\SistemaCine.exe
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\obj\Debug\SistemaCine.pdb
+C:\Users\TheWichol45\source\repos\SistemaCine\SistemaCine\obj\Debug\SistemaCine.exe.config
