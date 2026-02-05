@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12CD3252-BA88-43FC-8B1F-A17862AA0DCA}|SistemaCine\\SistemaCine.csproj|c:\\users\\thewichol45\\source\\repos\\sistemacine\\sistemacine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12CD3252-BA88-43FC-8B1F-A17862AA0DCA}|SistemaCine\\SistemaCine.csproj|solutionrelative:sistemacine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12CD3252-BA88-43FC-8B1F-A17862AA0DCA}|SistemaCine\\SistemaCine.csproj|c:\\users\\thewichol45\\source\\repos\\sistemacine\\sistemacine\\boleto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12CD3252-BA88-43FC-8B1F-A17862AA0DCA}|SistemaCine\\SistemaCine.csproj|solutionrelative:sistemacine\\boleto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12CD3252-BA88-43FC-8B1F-A17862AA0DCA}|SistemaCine\\SistemaCine.csproj|c:\\users\\thewichol45\\source\\repos\\sistemacine\\sistemacine\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12CD3252-BA88-43FC-8B1F-A17862AA0DCA}|SistemaCine\\SistemaCine.csproj|solutionrelative:sistemacine\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Boleto.cs",
+              "DocumentMoniker": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\SistemaCine\\Boleto.cs",
+              "RelativeDocumentMoniker": "SistemaCine\\Boleto.cs",
+              "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\SistemaCine\\Boleto.cs",
+              "RelativeToolTip": "SistemaCine\\Boleto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:18:53.881Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\SistemaCine\\Pelicula.cs",
+              "RelativeDocumentMoniker": "SistemaCine\\Pelicula.cs",
+              "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\SistemaCine\\Pelicula.cs",
+              "RelativeToolTip": "SistemaCine\\Pelicula.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:18:35.867Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\SistemaCine\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaCine\\Program.cs",
+              "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\SistemaCine\\SistemaCine\\Program.cs",
+              "RelativeToolTip": "SistemaCine\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T00:16:01.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
